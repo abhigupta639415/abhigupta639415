@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Abhishek Gupta - Full-Stack Developer, MERN Stack, Generative AI">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="88%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Atmosphere -->
+    <rect width="900" height="220" fill="url(#bgGrad)" />
+    <rect width="900" height="220" fill="url(#grid)" />
+    <rect width="900" height="220" fill="url(#glowLeft)" />
+    <rect width="900" height="220" fill="url(#glowRight)" />
+
+    <!-- Top Accent Line -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentGrad)" />
+
+    <!-- Left Content -->
+    <g transform="translate(46, 38)">
+      <!-- Status / Handle Pill -->
+      <rect x="0" y="0" width="162" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+      <circle cx="15" cy="13" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="27" y="17" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">@abhigupta639415</text>
+
+      <!-- Name -->
+      <text x="0" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Abhishek Gupta</text>
+
+      <!-- Role Subtitle -->
+      <text x="0" y="103" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+        <tspan fill="#38BDF8">Full-Stack Developer</tspan>
+        <tspan fill="#475569">  •  </tspan>
+        <tspan fill="#E2E8F0">MERN Stack</tspan>
+        <tspan fill="#475569">  •  </tspan>
+        <tspan fill="#34D399">Generative AI</tspan>
+      </text>
+
+      <!-- Bottom Highlights -->
+      <g transform="translate(0, 130)">
+        <rect x="0" y="0" width="152" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+        <text x="12" y="16" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">B.Tech CSE (2023–27)</text>
+
+        <rect x="162" y="0" width="166" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+        <text x="174" y="16" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">AWS Cloud Practitioner</text>
+
+        <rect x="338" y="0" width="114" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+        <text x="350" y="16" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">250+ LeetCode</text>
+      </g>
+    </g>
+
+    <!-- Right Decorative Code Card -->
+    <g transform="translate(566, 28)">
+      <rect x="0" y="0" width="288" height="164" rx="12" fill="#090D16" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
+      <!-- Window Dots -->
+      <circle cx="18" cy="16" r="4" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="32" cy="16" r="4" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="46" cy="16" r="4" fill="#10B981" fill-opacity="0.85" />
+      <text x="220" y="19" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">profile.ts</text>
+      <line x1="0" y1="30" x2="288" y2="30" stroke="#1E293B" stroke-width="1" />
+
+      <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">
+        <text x="16" y="52"><tspan fill="#C084FC">const</tspan> <tspan fill="#38BDF8">developer</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#94A3B8">{</tspan></text>
+        <text x="30" y="72"><tspan fill="#7DD3FC">stack</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"MERN + AI"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="30" y="92"><tspan fill="#7DD3FC">cloud</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"AWS Certified"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="30" y="112"><tspan fill="#7DD3FC">focus</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"Scalable Apps"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="30" y="132"><tspan fill="#7DD3FC">status</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#FBBF24">"Open to Build"</tspan></text>
+        <text x="16" y="152"><tspan fill="#94A3B8">};</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="none" stroke="#30363D" stroke-width="1.2" />
+</svg>
