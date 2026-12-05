@@ -39,34 +39,6 @@ My development experience includes building responsive React interfaces, Node.js
 | **AI Integration** | Generative AI, Google Gemini API, Gemini Vision, OpenAI API |
 | **Cloud & Deployment** | AWS (EC2, S3, IAM), Vercel, Render |
 | **Tools** | Git, GitHub, Postman, VS Code |
-| **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
-
----
-
-## 🚀 Featured Projects
-
-### 🥗 NutriGenie — AI-Powered Nutrition Platform
-
-A full-stack project focused on nutrition and fitness guidance, with AI-powered capabilities.
-
-- AI-assisted nutrition and fitness recommendations
-- Food-image understanding using Gemini Vision
-- Conversational AI integration
-- Full-stack application architecture and API integration
-
-**Tech:** React.js, Node.js, Express.js, MongoDB, Google Gemini API, Gemini Vision
-
-### 🎬 NetflixGPT — AI-Powered Movie Discovery
-
-A Netflix-inspired movie discovery application that combines a familiar browsing experience with AI-assisted search and recommendations.
-
-- Natural-language movie discovery using an AI integration
-- Movie information powered by the TMDB API
-- Firebase authentication
-- State management with Redux Toolkit
-- Responsive interface and multilingual support
-
-**Tech:** React.js, Redux Toolkit, Tailwind CSS, Firebase, OpenAI API, TMDB API
 
 ---
 
